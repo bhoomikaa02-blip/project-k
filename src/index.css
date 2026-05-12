@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #fff;
+  overflow-x: hidden;
+  cursor: none; /* Phase 5 Custom Cursor */
+}
+
+.hoverable {
+  /* Used for custom cursor interactions */
+}
+.text-shadow-glow { text-shadow: 0 0 40px rgba(220, 38, 38, 0.8); }
